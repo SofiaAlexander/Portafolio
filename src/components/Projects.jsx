@@ -8,7 +8,7 @@ const projects = [
     description:
       'Plataforma que automatiza la revisión de conversaciones de agentes de atención al cliente, detectando incumplimientos de guion y alertas de fraude mediante reglas configurables.',
     technologies: ['React', 'Vite', 'Tailwind', 'FastAPI', 'SQLAlchemy', 'JWT'],
-    link: '#',
+    link: 'https://github.com/SofiaAlexander/sistema-antifraude',
   },
 ]
 
